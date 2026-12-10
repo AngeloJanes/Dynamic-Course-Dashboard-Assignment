@@ -1,0 +1,8 @@
+.event {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid blue;
+}
+.event[data-status="Closed"] {
+    color: gray;
+}
